@@ -12,11 +12,11 @@ It does nothing on any other model. Other root managers have not been tested.
 
 ## Install
 
-1. Download the zip from Releases, or zip `module.prop` and `service.sh` yourself (both at the top level of the zip).
-2. In SukiSU Nova, go to Modules, install from storage and pick the zip.
-3. Restart and select Full-screen AOD.
+1. Download the zip from Releases
+2. In your rooting method, go to Modules, install from storage and pick the zip.
+3. Restart and select Full-screen AOD in Settings
 
-Check the log:
+Check the log(to Know if the module is working):
 
 ```
 su -c "cat /data/adb/modules/fullscreen_aod_allday/aod.log"
@@ -36,11 +36,6 @@ It changes no system files.
 
 Disable or uninstall the module and restart.
 
-If the phone bootloops, use safe mode (tap Volume Down several times as soon as the first screen appears), or with ADB root access:
-
-```
-adb shell su -c "ksud module disable fullscreen_aod_allday"
-```
 
 ## Risks
 
@@ -51,7 +46,7 @@ adb shell su -c "ksud module disable fullscreen_aod_allday"
 
 ## Credits
 
-The `keep_aod_on` switch was documented by [Astroisback/oneplus-13r-aod](https://github.com/Astroisback/oneplus-13r-aod) and also used by [tianyuwang97/oppo-pad-mini-aod-helper](https://github.com/tianyuwang97/oppo-pad-mini-aod-helper). This module is a separate script that uses the same command.
+The `keep_aod_on` switch was documented by [Astroisback/oneplus-13r-aod](https://github.com/Astroisback/oneplus-13r-aod) and also used by [tianyuwang97/oppo-pad-mini-aod-helper](https://github.com/tianyuwang97/oppo-pad-mini-aod-helper). This module is a separate script that automates the same command.
 
 ## Licence
 
