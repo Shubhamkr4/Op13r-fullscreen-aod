@@ -16,7 +16,7 @@ It does nothing on any other model. Other root managers have not been tested.
 2. In your rooting method, go to Modules, install from storage and pick the zip.
 3. Restart and select Full-screen AOD in Settings
 
-Check the log(to Know if the module is working):
+ Check the log(to Know if the module is  working):
 
 ```
 su -c "cat /data/adb/modules/fullscreen_aod_allday/aod.log"
